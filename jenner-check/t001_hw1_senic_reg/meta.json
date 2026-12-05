@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hw1_senic_reg",
+  "source_file": "hw 1/code_hw1.sas",
+  "source_blob_sha": "b8cea85a891f78d79859976a091ee02f11497136",
+  "source_commit": "5992fe4280d40e630305f7d760da5f4a40795b34",
+  "notes": "Original script with data inlined as datalines (senic.csv rows / simulated rows for project 2), libname redirected to the working directory; analysis steps unchanged."
+}

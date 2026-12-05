@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-05T05:36:10.563696Z",
+  "_captured_run_id": "r_4c171187f3024a06ab88877d591edb78",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set HW.SENIC has 100 observations and 12 variables.",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: PROC REG data=HW.SENIC",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

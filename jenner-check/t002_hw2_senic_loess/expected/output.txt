@@ -1,0 +1,345 @@
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  risk
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean               4.40100001    Sum Observations    440.100001
+                            Std Deviation      1.29680999    Variance            1.68171615
+                            Skewness           -0.1088082    Kurtosis            0.54111313
+                            Uncorrected SS     2103.37001    Corrected SS        166.489899
+                            Coeff Variation    29.4662574    Std Error Mean        0.129681
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     4.401000     Std Deviation            1.29681
+                                 Median   4.450000     Variance                 1.68172
+                                 Mode     4.300000     Range                    6.50000
+                                                       Interquartile Range      1.50000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 6.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  33.93712    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     7.80000
+                                                99%          7.75000
+                                                95%          6.35000
+                                                90%          5.75000
+                                                75% Q3       5.20000
+                                                50% Median   4.45000
+                                                25% Q1       3.70000
+                                                10%          2.75000
+                                                5%           1.90000
+                                                1%           1.30000
+                                                0% Min       1.30000
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          1.30000        93   6.40000        18
+                                          1.30000        40   6.50000        47
+                                          1.60000         2   7.60000        53
+                                          1.70000        85   7.70000        13
+                                          1.80000        49   7.80000        54
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  nurses
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                   177.22    Sum Observations         17722
+                            Std Deviation      138.202938    Variance            19100.0521
+                            Skewness            1.4252313    Kurtosis            1.79287645
+                            Uncorrected SS        5031598    Corrected SS        1890905.16
+                            Coeff Variation     77.983827    Std Error Mean      13.8202938
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     177.2200     Std Deviation          138.20294
+                                 Median   148.0000     Variance                   19100
+                                 Mode      35.0000     Range                  642.00000
+                                                       Interquartile Range    146.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.82317    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       656.0
+                                                99%            642.5
+                                                95%            471.5
+                                                90%            381.5
+                                                75% Q3         219.0
+                                                50% Median     148.0
+                                                25% Q1          73.0
+                                                10%             49.0
+                                                5%              36.5
+                                                1%              17.5
+                                                0% Min          14.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               14        93       497        24
+                                               21        40       519        20
+                                               35        77       528        66
+                                               35        57       629        46
+                                               35        49       656        11
+
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  length
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean               9.57769996    Sum Observations    957.769996
+                            Std Deviation      1.72993653    Variance             2.9926804
+                            Skewness           2.05971862    Kurtosis            9.97415216
+                            Uncorrected SS     9469.50901    Corrected SS        296.275359
+                            Coeff Variation    18.0621291    Std Error Mean      0.17299365
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     9.577700     Std Deviation            1.72994
+                                 Median   9.355000     Variance                 2.99268
+                                 Mode     8.280000     Range                   12.86000
+                                                       Interquartile Range      2.09000
+
+     Note: The mode displayed is the smallest of 6 modes with a count of 2.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  55.36446    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max    19.56000
+                                                99%         16.57500
+                                                95%         11.89000
+                                                90%         11.43500
+                                                75% Q3      10.44500
+                                                50% Median   9.35500
+                                                25% Q1       8.35500
+                                                10%          7.72500
+                                                5%           7.46000
+                                                1%           6.89000
+                                                0% Min       6.70000
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          6.70000        76   12.0100        98
+                                          7.08000        72   12.0700        54
+                                          7.13000         1   12.7800        13
+                                          7.14000        57   13.5900        34
+                                          7.39000        71   19.5600        47
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  svcs
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean               43.7929997    Sum Observations    4379.29997
+                            Std Deviation       14.704931    Variance            216.234995
+                            Skewness           0.04984539    Kurtosis            -0.0585431
+                            Uncorrected SS     213189.947    Corrected SS        21407.2645
+                            Coeff Variation    33.5782684    Std Error Mean       1.4704931
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     43.79300     Std Deviation           14.70493
+                                 Median   45.70000     Variance               216.23500
+                                 Mode     45.70000     Range                   74.30000
+                                                       Interquartile Range     20.00000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  29.78117    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max    80.00000
+                                                99%         78.55000
+                                                95%         68.60000
+                                                90%         64.30000
+                                                75% Q3      54.30000
+                                                50% Median  45.70000
+                                                25% Q1      34.30000
+                                                10%         25.70000
+                                                5%          18.55000
+                                                1%           8.55000
+                                                0% Min       5.70000
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          5.70000        93   68.6000        78
+                                         11.40000        49   71.4000        52
+                                         14.30000        40   74.3000        46
+                                         17.10000        21   77.1000        20
+                                         17.10000        15   80.0000        11
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                Dependent Variable: risk                                                
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                  Analysis of Variance                       
+
+                                                       Sum of      Mean
+                           Source                 DF    Squares    Square   F Value    Pr > F
+                           ---------------  --------  ---------  --------  --------  --------
+                           Model                   1   19.51730  19.51730     13.01    0.0005
+                           Error                  98  146.97260   1.49972                    
+                           Corrected Total        99  166.48990                              
+
+                               Root MSE             1.22463    R-Square            0.1172
+                               Dependent Mean       4.40100    Adj R-Sq            0.1082
+                               Coeff Var           27.82619
+
+                                                  Parameter Estimates                       
+
+                           Variable         DF  Estimate  Standard Error   t Value  Pr > |t|
+                           ---------  --------  --------  --------------  --------  --------
+                           Intercept         1   3.83164         0.19977     19.18    <.0001
+                           nurses            1   0.00321      0.00089057      3.61    0.0005
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     3
+
+
+                                                  The LOESS Procedure
+
+                                              Independent Variable Scaling
+                                                 Scaling applied: None
+
+                                               Statistic           nurses
+
+                                               Minimum Value     14.00000
+                                               Maximum Value    656.00000
+
+                                                Smoothing Parameter: 0.3
+                                                Dependent Variable: risk
+
+                                                      Fit Summary
+
+                                       Fit Method                        kd Tree
+                                       Blending                           Linear
+                                       Number of Observations                100
+                                       Number of Fitting Points               21
+                                       kd Tree Bucket Size                     6
+                                       Degree of Local Polynomials             1
+                                       Smoothing Parameter               0.30000
+                                       Points in Local Neighborhood           30
+                                       Residual Sum of Squares         105.92549
+
+                                                Smoothing Parameter: 0.4
+                                                Dependent Variable: risk
+
+                                                      Fit Summary
+
+                                       Fit Method                        kd Tree
+                                       Blending                           Linear
+                                       Number of Observations                100
+                                       Number of Fitting Points               17
+                                       kd Tree Bucket Size                     8
+                                       Degree of Local Polynomials             1
+                                       Smoothing Parameter               0.40000
+                                       Points in Local Neighborhood           40
+                                       Residual Sum of Squares         109.25438
+
+                                                Smoothing Parameter: 0.6
+                                                Dependent Variable: risk
+
+                                                      Fit Summary
+
+                                       Fit Method                        kd Tree
+                                       Blending                           Linear
+                                       Number of Observations                100
+                                       Number of Fitting Points               13
+                                       kd Tree Bucket Size                    12
+                                       Degree of Local Polynomials             1
+                                       Smoothing Parameter               0.60000
+                                       Points in Local Neighborhood           60
+                                       Residual Sum of Squares         115.48707
+
+                                                Smoothing Parameter: 0.7
+                                                Dependent Variable: risk
+
+                                                      Fit Summary
+
+                                       Fit Method                        kd Tree
+                                       Blending                           Linear
+                                       Number of Observations                100
+                                       Number of Fitting Points                9
+                                       kd Tree Bucket Size                    14
+                                       Degree of Local Polynomials             1
+                                       Smoothing Parameter               0.70000
+                                       Points in Local Neighborhood           70
+                                       Residual Sum of Squares         118.20641
+

@@ -1,0 +1,838 @@
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     1
+
+                                                  The MEANS Procedure
+
+                               N
+      peakDiseaseSeverity    Obs    Variable     N            Mean         Std Dev         Minimum         Maximum
+      ------------------------------------------------------------------------------------------------------------
+                        1     20    age         20            50.7            17.8            25.0            80.0
+                                    SpikeIgG    20            47.7            28.9            11.6           136.1
+                                    daysPSO     20            20.6             9.9             7.0            37.0
+
+                        2     18    age         18            53.1            15.9            27.0            78.0
+                                    SpikeIgG    18            80.6            39.4            16.4           166.4
+                                    daysPSO     18            17.2             8.3             4.0            33.0
+
+                        3     22    age         22            50.0            15.4            26.0            77.0
+                                    SpikeIgG    22           106.5            46.9            37.8           205.2
+                                    daysPSO     22            19.3             8.4             3.0            40.0
+      ------------------------------------------------------------------------------------------------------------
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     2
+
+                                                  The MEANS Procedure
+
+                     Variable     N            Mean         Std Dev         Minimum         Maximum
+                     ------------------------------------------------------------------------------
+                     age         60            51.2            16.2            25.0            80.0
+                     SpikeIgG    60            79.1            46.0            11.6           205.2
+                     daysPSO     60            19.1             8.9             3.0            40.0
+                     ------------------------------------------------------------------------------
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     3
+
+                                                   The FREQ Procedure
+
+                                         Table of gender by peakDiseaseSeverity
+
+                                      gender     peakDiseaseSeverity
+
+                                      Frequency|
+                                      Col Pct  |       1|       2|       3|  Total
+                                      ---------+--------+--------+--------+
+                                             1 |     12 |     12 |     11 |     35
+                                               |  60.00 |  66.67 |  50.00 |
+                                      ---------+--------+--------+--------+
+                                             2 |      8 |      6 |     11 |     25
+                                               |  40.00 |  33.33 |  50.00 |
+                                      ---------+--------+--------+--------+
+                                      Total          20       18       22       60
+
+                                 Statistics for Table of gender by peakDiseaseSeverity
+
+                                 Statistic                     DF       Value      Prob
+                                 ------------------------------------------------------
+                                 Chi-Square                     2      1.1657    0.5583
+                                 Likelihood Ratio Chi-Square    2      1.1697    0.5572
+                                 Mantel-Haenszel Chi-Square     1      0.4529    0.5010
+                                 Phi Coefficient                       0.1394
+                                 Contingency Coefficient               0.1381
+                                 Cramer's V                            0.1394
+
+                                           Fisher's Exact Test
+                                           ----------------------------------
+                                           Table Probability (P)       0.0318
+                                           Pr <= P                     0.5432
+
+                                                    Sample Size = 60
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     4
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information        
+
+                                        Class                  Levels  Values  
+                                        -------------------  --------  --------
+                                        peakDiseaseSeverity         3  1 2 3   
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                Dependent Variable: age
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    peakDiseaseSeverity      2        102.3556         51.1778       0.19     0.8269
+                    Error                   57      15297.9778        268.3856
+                    Corrected Total         59      15400.3333
+
+                                   R-Square: 0.0066  Root MSE: 16.3825  Mean: 51.1667
+
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     5
+
+                                                 The NPAR1WAY Procedure
+                                       Analysis of Variance for Variable SpikeIgG
+                                       Classified by Variable peakDiseaseSeverity
+
+                                       peakDiseaseSeverity         N        Mean
+                                       -------------------  --------  ----------
+                                       1                          20   47.725000
+                                       2                          18   80.583333
+                                       3                          22  106.536364
+
+                                                  Analysis of Variance                        
+
+                          Source          DF  Sum of Squares   Mean Square   F Value    Pr > F
+                          --------  --------  --------------  ------------  --------  --------
+                          Among            2    36287.875924  18143.937962   11.6841    <.0001
+                          Within          57    88513.853409   1552.874621                    
+
+                                                 The NPAR1WAY Procedure
+                                   Wilcoxon Scores (Rank Sums) for Variable SpikeIgG                      
+                                      Classified by Variable peakDiseaseSeverity                          
+
+             peakDiseaseSeverity         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+             -------------------  --------  -------------  -----------------  ----------------  ----------
+             1                          20       352.5000           610.0000           63.7686     17.6250
+             2                          18       586.5000           549.0000           61.9902     32.5833
+             3                          22       891.0000           671.0000           65.1877     40.5000
+
+                                           Average scores were used for ties.
+
+                                                  Kruskal-Wallis Test   
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square        18.3402
+                                               DF                      2
+                                               Pr > Chi-Square    0.0001
+
+                                                 The NPAR1WAY Procedure
+                          Median Scores (Number of Points Above Median) for Variable SpikeIgG             
+                                      Classified by Variable peakDiseaseSeverity                          
+
+             peakDiseaseSeverity         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+             -------------------  --------  -------------  -----------------  ----------------  ----------
+             1                          20         3.0000            10.0000            1.8411      0.1500
+             2                          18        10.0000             9.0000            1.7898      0.5556
+             3                          22        17.0000            11.0000            1.8821      0.7727
+
+                                           Average scores were used for ties.
+
+                                                Median One-Way Analysis 
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square        16.2915
+                                               DF                      2
+                                               Pr > Chi-Square    0.0003
+
+                                                 The NPAR1WAY Procedure
+                                 Van der Waerden Scores (Normal) for Variable SpikeIgG                    
+                                      Classified by Variable peakDiseaseSeverity                          
+
+             peakDiseaseSeverity         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+             -------------------  --------  -------------  -----------------  ----------------  ----------
+             1                          20       -13.6043             0.0000            3.4669     -0.6802
+             2                          18         1.3548             0.0000            3.3702      0.0753
+             3                          22        12.2495             0.0000            3.5441      0.5568
+
+                                           Average scores were used for ties.
+
+                                            Van der Waerden One-Way Analysis
+
+                                            Statistic           Value
+                                            ---------------  --------
+                                            Chi-Square        17.9445
+                                            DF                      2
+                                            Pr > Chi-Square    0.0001
+
+                                                 The NPAR1WAY Procedure
+                                   Savage Scores (Exponential) for Variable SpikeIgG                      
+                                      Classified by Variable peakDiseaseSeverity                          
+
+             peakDiseaseSeverity         N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+             -------------------  --------  -------------  -----------------  ----------------  ----------
+             1                          20       -11.6670             0.0000            3.5358     -0.5834
+             2                          18        -0.1177             0.0000            3.4372     -0.0065
+             3                          22        11.7847             0.0000            3.6144      0.5357
+
+                                           Average scores were used for ties.
+
+                                                Savage One-Way Analysis 
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square        13.9923
+                                               DF                      2
+                                               Pr > Chi-Square    0.0009
+
+                                                 The NPAR1WAY Procedure
+                                     Kolmogorov-Smirnov Test for Variable SpikeIgG                
+                                      Classified by Variable peakDiseaseSeverity                  
+
+                     peakDiseaseSeverity         N  EDF at Maximum  Deviation from Mean at Maximum
+                     -------------------  --------  --------------  ------------------------------
+                     1                          20        0.750000                        1.565248
+                     2                          18        0.388889                       -0.047140
+                     3                          22        0.090909                       -1.449765
+                     Total                      60        0.400000                                
+
+                                      Maximum Deviation Occurred at Observation 12
+                                      Value of SpikeIgG at Maximum = 58.0
+
+                                       Kolmogorov-Smirnov Statistics (Asymptotic)
+
+                                       Statistic     Value
+                                       ---------  --------
+                                       KS         0.275501
+                                       KSa        2.134020
+
+                                      Cramer-von Mises Test for Variable SpikeIgG       
+                                      Classified by Variable peakDiseaseSeverity        
+
+                               peakDiseaseSeverity         N  Summed Deviation from Mean
+                               -------------------  --------  --------------------------
+                               1                          20                    1.149815
+                               2                          18                    0.101204
+                               3                          22                    0.732231
+
+                                        Cramer-von Mises Statistics (Asymptotic)
+
+                                        Statistic     Value
+                                        ---------  --------
+                                        CM         0.033054
+                                        CMa        1.983249
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     6
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information        
+
+                                        Class                  Levels  Values  
+                                        -------------------  --------  --------
+                                        peakDiseaseSeverity         3  1 2 3   
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                              Dependent Variable: daysPSO
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    peakDiseaseSeverity      2        113.3273         56.6636       0.71     0.4945
+                    Error                   57       4530.0727         79.4750
+                    Corrected Total         59       4643.4000
+
+                                   R-Square: 0.0244  Root MSE: 8.9149  Mean: 19.1000
+
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     7
+
+                                                   The GLM Procedure
+                                                Class Level Information        
+
+                                        Class                  Levels  Values  
+                                        -------------------  --------  --------
+                                        peakDiseaseSeverity         3  1 2 3   
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   The GLM Procedure
+                                            Dependent Variable: logSpikeIgG                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   2      7.90442106   3.95221053     12.93    <.0001
+                       Error                  57     17.42864837   0.30576576                    
+                       Corrected Total        59     25.33306943                                 
+
+                                    R-Square  Coeff Var  Root MSE  logSpikeIgG Mean
+                                    --------  ---------  --------  ----------------
+                                    0.312020   13.21714  0.552961          4.183665
+
+                       Source                     DF   Type I SS  Mean Square   F Value    Pr > F
+                       -------------------  --------  ----------  -----------  --------  --------
+                       peakDiseaseSeverity         2  7.90442106   3.95221053     12.93    <.0001
+
+                      Source                     DF  Type III SS  Mean Square   F Value    Pr > F
+                      -------------------  --------  -----------  -----------  --------  --------
+                      peakDiseaseSeverity         2   7.90442106   3.95221053     12.93    <.0001
+
+                                                  Parameter Estimates                           
+
+                       Parameter                    Estimate  Standard Error   t Value  Pr > |t|
+                       ---------------------  --------------  --------------  --------  --------
+                       Intercept               4.569318728 B      0.11789166     38.76    <.0001
+                       peakDiseaseSeverity 1  -0.863580899 B      0.17084125     -5.05    <.0001
+                       peakDiseaseSeverity 2  -0.325978729 B      0.17574251     -1.85    0.0688
+                       peakDiseaseSeverity 3   0.000000000 B               .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+                                                   Contrast Results                          
+
+                          Contrast           DF  Contrast SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          tau1 - tau2         1   2.73804719   2.73804719      8.95    0.0041
+                          tau2 - tau3         1   1.05199511   1.05199511      3.44    0.0688
+                          tau1 - tau3         1   7.81284919   7.81284919     25.55    <.0001
+
+                                                   Estimate Results                    
+
+                                Parameter  Estimate  Standard Error   t Value  Pr > |t|
+                                ---------  --------  --------------  --------  --------
+                                mu1         3.70574         0.12365     29.97    <.0001
+                                mu2         4.24334         0.13033     32.56    <.0001
+                                mu3         4.56932         0.11789     38.76    <.0001
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     8
+
+                                                   The CORR Procedure
+
+                                           2  Variables:  logSpikeIgG daysPSO
+
+
+                                                   Simple Statistics
+
+                   Variable            N        Mean     Std Dev         Sum     Minimum     Maximum
+
+                   logSpikeIgG        60     4.18366     0.65527   251.01989     2.45101     5.32399
+                   daysPSO            60    19.10000     8.87140        1146     3.00000    40.00000
+
+
+                                        Pearson Correlation Coefficients, N = 60
+                                              Prob > |r| under H0: Rho=0
+
+                                                      logSpikeIgG       daysPSO
+
+                                        logSpikeIgG       1.00000       0.17236
+                                                                         0.1879
+
+                                        daysPSO           0.17236       1.00000
+                                                           0.1879
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026     9
+
+                                                   The GLM Procedure
+                                                Class Level Information        
+
+                                        Class                  Levels  Values  
+                                        -------------------  --------  --------
+                                        peakDiseaseSeverity         3  1 2 3   
+                                        gender                      2  1 2     
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   The GLM Procedure
+                                            Dependent Variable: logSpikeIgG                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   7     11.55931925   1.65133132      6.23    <.0001
+                       Error                  52     13.77375017   0.26487981                    
+                       Corrected Total        59     25.33306943                                 
+
+                                    R-Square  Coeff Var  Root MSE  logSpikeIgG Mean
+                                    --------  ---------  --------  ----------------
+                                    0.456294   12.30177  0.514665          4.183665
+
+                   Source                             DF   Type I SS  Mean Square   F Value    Pr > F
+                   ---------------------------  --------  ----------  -----------  --------  --------
+                   peakDiseaseSeverity                 2  7.90442106   3.95221053     14.92    <.0001
+                   daysPSO                             1  1.19830617   1.19830617      4.52    0.0382
+                   peakDiseaseSeverity*daysPSO         2  2.14022123   1.07011061      4.04    0.0234
+                   gender                              1  0.00492754   0.00492754      0.02    0.8920
+                   gender*daysPSO                      1  0.31144325   0.31144325      1.18    0.2832
+
+                  Source                             DF  Type III SS  Mean Square   F Value    Pr > F
+                  ---------------------------  --------  -----------  -----------  --------  --------
+                  peakDiseaseSeverity                 2   4.54018755   2.27009377      8.57    0.0006
+                  daysPSO                             1   0.89273152   0.89273152      3.37    0.0721
+                  peakDiseaseSeverity*daysPSO         2   1.87615907   0.93807954      3.54    0.0361
+                  gender                              1   0.23129403   0.23129403      0.87    0.3544
+                  gender*daysPSO                      1   0.31144325   0.31144325      1.18    0.2832
+
+                                                  Parameter Estimates                               
+
+                   Parameter                            Estimate  Standard Error   t Value  Pr > |t|
+                   -----------------------------  --------------  --------------  --------  --------
+                   Intercept                       4.014795950 B      0.38800446     10.35    <.0001
+                   peakDiseaseSeverity 1          -1.243579169 B      0.40558981     -3.07    0.0034
+                   peakDiseaseSeverity 2           0.306961189 B      0.40593979      0.76    0.4530
+                   peakDiseaseSeverity 3           0.000000000 B               .         .         .
+                   daysPSO                         0.029687318 B      0.01927735      1.54    0.1296
+                   peakDiseaseSeverity*daysPSO 1   0.018229760 B      0.01858120      0.98    0.3311
+                   peakDiseaseSeverity*daysPSO 2  -0.033163385 B      0.02038806     -1.63    0.1099
+                   peakDiseaseSeverity*daysPSO 3   0.000000000 B               .         .         .
+                   gender 1                        0.318208956 B      0.34052940      0.93    0.3544
+                   gender 2                        0.000000000 B               .         .         .
+                   gender*daysPSO 1               -0.018307979 B      0.01688400     -1.08    0.2832
+                   gender*daysPSO 2                0.000000000 B               .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026    10
+
+                                                   The GLM Procedure
+                                                Class Level Information        
+
+                                        Class                  Levels  Values  
+                                        -------------------  --------  --------
+                                        peakDiseaseSeverity         3  1 2 3   
+                                        gender                      2  1 2     
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   The GLM Procedure
+                                            Dependent Variable: logSpikeIgG                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   9     13.92437984   1.54715332      6.78    <.0001
+                       Error                  50     11.40868958   0.22817379                    
+                       Corrected Total        59     25.33306943                                 
+
+                                    R-Square  Coeff Var  Root MSE  logSpikeIgG Mean
+                                    --------  ---------  --------  ----------------
+                                    0.549652   11.41763  0.477675          4.183665
+
+                   Source                             DF   Type I SS  Mean Square   F Value    Pr > F
+                   ---------------------------  --------  ----------  -----------  --------  --------
+                   peakDiseaseSeverity                 2  7.90442106   3.95221053     17.32    <.0001
+                   gender                              1  0.00119159   0.00119159      0.01    0.9427
+                   peakDiseaseSeverity*gender          2  1.62921683   0.81460842      3.57    0.0355
+                   daysPSO                             1  1.01783472   1.01783472      4.46    0.0397
+                   daysPSO*peakDiseaseSeverity         2  3.34952359   1.67476179      7.34    0.0016
+                   daysPSO*gender                      1  0.02219206   0.02219206      0.10    0.7564
+
+                  Source                             DF  Type III SS  Mean Square   F Value    Pr > F
+                  ---------------------------  --------  -----------  -----------  --------  --------
+                  peakDiseaseSeverity                 2   5.43892230   2.71946115     11.92    <.0001
+                  gender                              1   0.04028811   0.04028811      0.18    0.6761
+                  peakDiseaseSeverity*gender          2   2.36506059   1.18253029      5.18    0.0090
+                  daysPSO                             1   0.36461407   0.36461407      1.60    0.2121
+                  daysPSO*peakDiseaseSeverity         2   3.11948645   1.55974322      6.84    0.0024
+                  daysPSO*gender                      1   0.02219206   0.02219206      0.10    0.7564
+
+                                                  Parameter Estimates                                
+
+                   Parameter                             Estimate  Standard Error   t Value  Pr > |t|
+                   ------------------------------  --------------  --------------  --------  --------
+                   Intercept                        4.298164870 B      0.37763319     11.38    <.0001
+                   peakDiseaseSeverity 1           -1.271045209 B      0.39825023     -3.19    0.0024
+                   peakDiseaseSeverity 2           -0.077636982 B      0.40457193     -0.19    0.8486
+                   peakDiseaseSeverity 3            0.000000000 B               .         .         .
+                   gender 1                        -0.092672411 B      0.37226868     -0.25    0.8044
+                   gender 2                         0.000000000 B               .         .         .
+                   peakDiseaseSeverity*gender 1 1  -0.187599744 B      0.30197201     -0.62    0.5373
+                   peakDiseaseSeverity*gender 1 2   0.000000000 B               .         .         .
+                   peakDiseaseSeverity*gender 2 1   0.870739109 B      0.33042726      2.64    0.0112
+                   peakDiseaseSeverity*gender 2 2   0.000000000 B               .         .         .
+                   peakDiseaseSeverity*gender 3 1   0.000000000 B               .         .         .
+                   peakDiseaseSeverity*gender 3 2   0.000000000 B               .         .         .
+                   daysPSO                          0.018979083 B      0.01819900      1.04    0.3020
+                   daysPSO*peakDiseaseSeverity 1    0.025389147 B      0.01746356      1.45    0.1522
+                   daysPSO*peakDiseaseSeverity 2   -0.044154375 B      0.01924796     -2.29    0.0260
+                   daysPSO*peakDiseaseSeverity 3    0.000000000 B               .         .         .
+                   daysPSO*gender 1                -0.005052939 B      0.01620236     -0.31    0.7564
+                   daysPSO*gender 2                 0.000000000 B               .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+                                                  Least Squares Means                      
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer       
+
+                                                 logSpikeIgG   Standard              LSMEAN
+                            peakDiseaseSeverity       LSMEAN      Error  Pr > |t|    Number
+                            -------------------  -----------  ---------  --------  --------
+                            1                      3.6861612  0.1108189    <.0001         1
+                            2                      4.0804576  0.1304364    <.0001         2
+                            3                      4.5660736  0.1018769    <.0001         3
+
+                                   Least Squares Means for effect peakDiseaseSeverity
+                                    Pr > |t| for H0: LSMean(i)=LSMean(j) 
+                                      
+                                      Dependent Variable: logSpikeIgG    
+
+                                   i/j              1         2         3
+                                   --------  --------  --------  --------
+                                   1                     0.0588    <.0001
+                                   2           0.0588              0.0137
+                                   3           <.0001    0.0137          
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026    11
+
+                                                   The GLM Procedure
+                                                Class Level Information        
+
+                                        Class                  Levels  Values  
+                                        -------------------  --------  --------
+                                        peakDiseaseSeverity         3  1 2 3   
+                                        gender                      2  1 2     
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   The GLM Procedure
+                                            Dependent Variable: logSpikeIgG                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   4      9.12376137   2.28094034      7.74    <.0001
+                       Error                  55     16.20930805   0.29471469                    
+                       Corrected Total        59     25.33306943                                 
+
+                                    R-Square  Coeff Var  Root MSE  logSpikeIgG Mean
+                                    --------  ---------  --------  ----------------
+                                    0.360152   12.97609  0.542876          4.183665
+
+                       Source                     DF   Type I SS  Mean Square   F Value    Pr > F
+                       -------------------  --------  ----------  -----------  --------  --------
+                       peakDiseaseSeverity         2  7.90442106   3.95221053     13.41    <.0001
+                       gender                      1  0.00119159   0.00119159      0.00    0.9495
+                       daysPSO                     1  1.21814873   1.21814873      4.13    0.0469
+
+                      Source                     DF  Type III SS  Mean Square   F Value    Pr > F
+                      -------------------  --------  -----------  -----------  --------  --------
+                      peakDiseaseSeverity         2   8.28064510   4.14032255     14.05    <.0001
+                      gender                      1   0.02103414   0.02103414      0.07    0.7903
+                      daysPSO                     1   1.21814873   1.21814873      4.13    0.0469
+
+                                                  Parameter Estimates                           
+
+                       Parameter                    Estimate  Standard Error   t Value  Pr > |t|
+                       ---------------------  --------------  --------------  --------  --------
+                       Intercept               4.267713389 B      0.19973825     21.37    <.0001
+                       peakDiseaseSeverity 1  -0.880996024 B      0.16853438     -5.23    <.0001
+                       peakDiseaseSeverity 2  -0.283745831 B      0.17551301     -1.62    0.1117
+                       peakDiseaseSeverity 3   0.000000000 B               .         .         .
+                       gender 1               -0.038867678 B      0.14548797     -0.27    0.7903
+                       gender 2                0.000000000 B               .         .         .
+                       daysPSO                 0.016618499        0.00817415      2.03    0.0469
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+                                         Means for Effect: peakDiseaseSeverity           
+
+                                            logSpikeIgG           daysPSO
+                               Level         Mean   Std Dev      Mean   Std Dev         N
+                               --------  --------  --------  --------  --------  --------
+                               1          3.70574   0.58625  20.60000   9.94935        20
+                               2          4.24334   0.60779  17.16667   8.31193        18
+                               3          4.56932   0.46897  19.31818   8.38017        22
+
+                                                  Least Squares Means                      
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer       
+
+                                                 logSpikeIgG   Standard              LSMEAN
+                            peakDiseaseSeverity       LSMEAN      Error  Pr > |t|    Number
+                            -------------------  -----------  ---------  --------  --------
+                            1                      3.6846968  0.1226371    <.0001         1
+                            2                      4.2819470  0.1316629    <.0001         2
+                            3                      4.5656929  0.1157554    <.0001         3
+
+                                   Least Squares Means for effect peakDiseaseSeverity
+                                    Pr > |t| for H0: LSMean(i)=LSMean(j) 
+                                      
+                                      Dependent Variable: logSpikeIgG    
+
+                                   i/j              1         2         3
+                                   --------  --------  --------  --------
+                                   1                     0.0043    <.0001
+                                   2           0.0043              0.2473
+                                   3           <.0001    0.2473          
+
+                                  Least Squares Means for Effect peakDiseaseSeverity   
+
+                                                                  95% Confidence Limits
+                                                     logSpikeIgG                       
+                                peakDiseaseSeverity       LSMEAN                       
+                                -------------------  -----------  ----------  ---------
+                                1                      3.6846968    3.438927   3.930467
+                                2                      4.2819470    4.018089   4.545805
+                                3                      4.5656929    4.333714   4.797672
+
+                                   Least Squares Means for Effect peakDiseaseSeverity                    
+
+                                               Simultaneous 95% Confidence Limits for LSMean(i)-LSMean(j)
+                                   Difference                                                            
+                                      Between                                                            
+                      i         j       Means                                                            
+               --------  --------  ----------  ----------------------------  ----------------------------
+                      1         2   -0.597250                     -1.028671                     -0.165829
+                      1         3   -0.880996                     -1.286953                     -0.475039
+                      2         3   -0.283746                     -0.706513                      0.139021
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026    12
+
+                                                   The GLM Procedure
+                                                Class Level Information        
+
+                                        Class                  Levels  Values  
+                                        -------------------  --------  --------
+                                        peakDiseaseSeverity         3  1 2 3   
+                                        gender                      2  1 2     
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   The GLM Procedure
+                                            Dependent Variable: logSpikeIgG                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   6     10.55266420   1.75877737      6.31    <.0001
+                       Error                  53     14.78040522   0.27887557                    
+                       Corrected Total        59     25.33306943                                 
+
+                                    R-Square  Coeff Var  Root MSE  logSpikeIgG Mean
+                                    --------  ---------  --------  ----------------
+                                    0.416557   12.62259  0.528087          4.183665
+
+                   Source                            DF   Type I SS  Mean Square   F Value    Pr > F
+                   --------------------------  --------  ----------  -----------  --------  --------
+                   peakDiseaseSeverity                2  7.90442106   3.95221053     14.17    <.0001
+                   gender                             1  0.00119159   0.00119159      0.00    0.9481
+                   daysPSO                            1  1.21814873   1.21814873      4.37    0.0414
+                   peakDiseaseSeverity*gender         2  1.42890283   0.71445141      2.56    0.0867
+
+                   Source                            DF  Type III SS  Mean Square   F Value    Pr > F
+                   --------------------------  --------  -----------  -----------  --------  --------
+                   peakDiseaseSeverity                2   7.49193926   3.74596963     13.43    <.0001
+                   gender                             1   0.00000363   0.00000363      0.00    0.9971
+                   daysPSO                            1   1.01783472   1.01783472      3.65    0.0615
+                   peakDiseaseSeverity*gender         2   1.42890283   0.71445141      2.56    0.0867
+
+                                                  Parameter Estimates                                
+
+                   Parameter                             Estimate  Standard Error   t Value  Pr > |t|
+                   ------------------------------  --------------  --------------  --------  --------
+                   Intercept                        4.368659787 B      0.22127755     19.74    <.0001
+                   peakDiseaseSeverity 1           -0.811117785 B      0.24549438     -3.30    0.0017
+                   peakDiseaseSeverity 2           -0.701348790 B      0.27163116     -2.58    0.0126
+                   peakDiseaseSeverity 3            0.000000000 B               .         .         .
+                   gender 1                        -0.189972744 B      0.22518753     -0.84    0.4027
+                   gender 2                         0.000000000 B               .         .         .
+                   daysPSO                          0.015303993        0.00801072      1.91    0.0615
+                   peakDiseaseSeverity*gender 1 1  -0.088471292 B      0.33114319     -0.27    0.7904
+                   peakDiseaseSeverity*gender 1 2   0.000000000 B               .         .         .
+                   peakDiseaseSeverity*gender 2 1   0.659938435 B      0.34930399      1.89    0.0643
+                   peakDiseaseSeverity*gender 2 2   0.000000000 B               .         .         .
+                   peakDiseaseSeverity*gender 3 1   0.000000000 B               .         .         .
+                   peakDiseaseSeverity*gender 3 2   0.000000000 B               .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+                                      Means for Effect: peakDiseaseSeverity*gender       
+
+                                            logSpikeIgG           daysPSO
+                               Level         Mean   Std Dev      Mean   Std Dev         N
+                               --------  --------  --------  --------  --------  --------
+                               1*1        3.61834   0.49120  22.16667   9.22283        12
+                               1*2        3.83684   0.72180  18.25000  11.15796         8
+                               2*1        4.42678   0.47761  18.91667   8.51158        12
+                               2*2        3.87647   0.71544  13.66667   7.31209         6
+                               3*1        4.47642   0.48080  19.45455  10.99421        11
+                               3*2        4.66222   0.46011  19.18182   5.15399        11
+
+                                                  Least Squares Means                           
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer            
+
+                                                      logSpikeIgG   Standard              LSMEAN
+                       peakDiseaseSeverity  gender         LSMEAN      Error  Pr > |t|    Number
+                       -------------------  --------  -----------  ---------  --------  --------
+                       1                    1           3.5714042  0.1544122    <.0001         1
+                       1                    2           3.8498483  0.1868310    <.0001         2
+                       2                    1           4.4295829  0.1524526    <.0001         3
+                       2                    2           3.9596173  0.2199402    <.0001         4
+                       3                    1           4.4709933  0.1592495    <.0001         5
+                       3                    2           4.6609660  0.1592255    <.0001         6
+
+                               Least Squares Means for effect peakDiseaseSeverity*gender      
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)                
+                                                                    
+                                            Dependent Variable: logSpikeIgG                   
+
+                          i/j              1         2         3         4         5         6
+                          --------  --------  --------  --------  --------  --------  --------
+                          1                     0.8599    0.0030    0.7127    0.0021    0.0001
+                          2           0.8599              0.1733    0.9989    0.1341    0.0201
+                          3           0.0030    0.1733              0.5011    1.0000    0.8987
+                          4           0.7127    0.9989    0.5011              0.4254    0.1198
+                          5           0.0021    0.1341    1.0000    0.4254              0.9578
+                          6           0.0001    0.0201    0.8987    0.1198    0.9578          
+
+                               Least Squares Means for Effect peakDiseaseSeverity*gender    
+
+                                                                       95% Confidence Limits
+                                                          logSpikeIgG                       
+                           peakDiseaseSeverity  gender         LSMEAN                       
+                           -------------------  --------  -----------  ----------  ---------
+                           1                    1           3.5714042    3.261693   3.881116
+                           1                    2           3.8498483    3.475113   4.224584
+                           2                    1           4.4295829    4.123802   4.735364
+                           2                    2           3.9596173    3.518473   4.400761
+                           3                    1           4.4709933    4.151579   4.790407
+                           3                    2           4.6609660    4.341600   4.980332
+
+                               Least Squares Means for Effect peakDiseaseSeverity*gender                 
+
+                                               Simultaneous 95% Confidence Limits for LSMean(i)-LSMean(j)
+                                   Difference                                                            
+                                      Between                                                            
+                      i         j       Means                                                            
+               --------  --------  ----------  ----------------------------  ----------------------------
+                      1         2   -0.278444                     -0.997083                      0.440195
+                      1         3   -0.858179                     -1.500203                     -0.216155
+                      1         4   -0.388213                     -1.194396                      0.417970
+                      1         5   -0.899589                     -1.554465                     -0.244713
+                      1         6   -1.089562                     -1.745103                     -0.434020
+                      2         3   -0.579735                     -1.292537                      0.133068
+                      2         4   -0.109769                     -0.959920                      0.740382
+                      2         5   -0.621145                     -1.347174                      0.104884
+                      2         6   -0.811118                     -1.536922                     -0.085314
+                      3         4    0.469966                     -0.320519                      1.260450
+                      3         5   -0.041410                     -0.693253                      0.610433
+                      3         6   -0.231383                     -0.883132                      0.420366
+                      4         5   -0.511376                     -1.315529                      0.292777
+                      4         6   -0.701349                     -1.504426                      0.101729
+                      5         6   -0.189973                     -0.855740                      0.475794
+
+
+                                                   The Jenner System              05:36 Saturday, December 5, 2026    13
+
+                                                   The GLM Procedure
+                                                Class Level Information        
+
+                                        Class                  Levels  Values  
+                                        -------------------  --------  --------
+                                        peakDiseaseSeverity         3  1 2 3   
+                                        gender                      2  1 2     
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                   The GLM Procedure
+                                            Dependent Variable: logSpikeIgG                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   4      9.12376137   2.28094034      7.74    <.0001
+                       Error                  55     16.20930805   0.29471469                    
+                       Corrected Total        59     25.33306943                                 
+
+                                    R-Square  Coeff Var  Root MSE  logSpikeIgG Mean
+                                    --------  ---------  --------  ----------------
+                                    0.360152   12.97609  0.542876          4.183665
+
+                       Source                     DF   Type I SS  Mean Square   F Value    Pr > F
+                       -------------------  --------  ----------  -----------  --------  --------
+                       peakDiseaseSeverity         2  7.90442106   3.95221053     13.41    <.0001
+                       gender                      1  0.00119159   0.00119159      0.00    0.9495
+                       daysPSO                     1  1.21814873   1.21814873      4.13    0.0469
+
+                      Source                     DF  Type III SS  Mean Square   F Value    Pr > F
+                      -------------------  --------  -----------  -----------  --------  --------
+                      peakDiseaseSeverity         2   8.28064510   4.14032255     14.05    <.0001
+                      gender                      1   0.02103414   0.02103414      0.07    0.7903
+                      daysPSO                     1   1.21814873   1.21814873      4.13    0.0469
+
+                                                  Parameter Estimates                           
+
+                       Parameter                    Estimate  Standard Error   t Value  Pr > |t|
+                       ---------------------  --------------  --------------  --------  --------
+                       Intercept               4.267713389 B      0.19973825     21.37    <.0001
+                       peakDiseaseSeverity 1  -0.880996024 B      0.16853438     -5.23    <.0001
+                       peakDiseaseSeverity 2  -0.283745831 B      0.17551301     -1.62    0.1117
+                       peakDiseaseSeverity 3   0.000000000 B               .         .         .
+                       gender 1               -0.038867678 B      0.14548797     -0.27    0.7903
+                       gender 2                0.000000000 B               .         .         .
+                       daysPSO                 0.016618499        0.00817415      2.03    0.0469
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+                                                  Least Squares Means                      
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer       
+
+                                                 logSpikeIgG   Standard              LSMEAN
+                            peakDiseaseSeverity       LSMEAN      Error  Pr > |t|    Number
+                            -------------------  -----------  ---------  --------  --------
+                            1                      3.6846968  0.1226371    <.0001         1
+                            2                      4.2819470  0.1316629    <.0001         2
+                            3                      4.5656929  0.1157554    <.0001         3
+
+                                   Least Squares Means for effect peakDiseaseSeverity
+                                    Pr > |t| for H0: LSMean(i)=LSMean(j) 
+                                      
+                                      Dependent Variable: logSpikeIgG    
+
+                                   i/j              1         2         3
+                                   --------  --------  --------  --------
+                                   1                     0.0043    <.0001
+                                   2           0.0043              0.2473
+                                   3           <.0001    0.2473          
+
+                                  Least Squares Means for Effect peakDiseaseSeverity   
+
+                                                                  95% Confidence Limits
+                                                     logSpikeIgG                       
+                                peakDiseaseSeverity       LSMEAN                       
+                                -------------------  -----------  ----------  ---------
+                                1                      3.6846968    3.438927   3.930467
+                                2                      4.2819470    4.018089   4.545805
+                                3                      4.5656929    4.333714   4.797672
+
+                                   Least Squares Means for Effect peakDiseaseSeverity                    
+
+                                               Simultaneous 95% Confidence Limits for LSMean(i)-LSMean(j)
+                                   Difference                                                            
+                                      Between                                                            
+                      i         j       Means                                                            
+               --------  --------  ----------  ----------------------------  ----------------------------
+                      1         2   -0.597250                     -1.028671                     -0.165829
+                      1         3   -0.880996                     -1.286953                     -0.475039
+                      2         3   -0.283746                     -0.706513                      0.139021
+
