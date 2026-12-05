@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hw2_senic_loess",
+  "source_file": "hw 2/code_hw2.sas",
+  "source_blob_sha": "5833c16a84affd9949ede34042db308378bfe24c",
+  "source_commit": "5992fe4280d40e630305f7d760da5f4a40795b34",
+  "notes": "Original script with data inlined as datalines (senic.csv rows / simulated rows for project 2), libname redirected to the working directory; analysis steps unchanged."
+}

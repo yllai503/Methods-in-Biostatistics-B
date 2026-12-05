@@ -1,0 +1,63 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          libname HW ".";
+NOTE: Library HW assigned path=..
+5
+6          data HW.SENIC;
+7            infile datalines dsd truncover;
+8            input id length age risk culture xray beds msch region census nurses svcs;
+9          datalines;
+110        ;
+111        run;
+NOTE: DATA HW.SENIC
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set HW.SENIC has 100 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+112
+113        proc univariate data=hw.senic;
+114        var risk nurses length svcs;
+115        histogram;
+116        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_histogram_risk.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_nurses.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_length.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_svcs.svg
+117
+118        /*1*/
+119        proc reg data=hw.senic;
+120        model risk = nurses;
+121        run;
+122
+123        proc loess data=hw.senic;
+NOTE: PROC REG data=HW.SENIC
+
+NOTE: PROC REG: processed 1 job(s) in batch
+124        model risk = nurses / smooth=0.3 0.4 0.6 0.7;
+125        run;
+NOTE: PROC LOESS data=HW.SENIC
+
+126
+NOTE: ODS plot written: ./ods_output/reg_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot.svg
+NOTE: ODS plot written: ./ods_output/loess_fitplot.svg
+NOTE: ODS plot written: ./ods_output/loess_residualplot.svg
+NOTE: ODS plot written: ./ods_output/loess_diagnosticspanel.svg
+NOTE: ODS plot written: ./ods_output/loess_fitplot1.svg
+NOTE: ODS plot written: ./ods_output/loess_residualplot1.svg
+NOTE: ODS plot written: ./ods_output/loess_diagnosticspanel1.svg
+NOTE: ODS plot written: ./ods_output/loess_fitplot2.svg
+NOTE: ODS plot written: ./ods_output/loess_residualplot2.svg
+NOTE: ODS plot written: ./ods_output/loess_diagnosticspanel2.svg
+NOTE: ODS plot written: ./ods_output/loess_fitplot3.svg
+NOTE: ODS plot written: ./ods_output/loess_residualplot3.svg
+NOTE: ODS plot written: ./ods_output/loess_diagnosticspanel3.svg
+NOTE: ODS plot written: ./ods_output/loess_fitpanel.svg
+NOTE: ODS plot written: ./ods_output/loess_residualsbysmooth.svg

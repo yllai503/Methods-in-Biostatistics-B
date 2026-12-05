@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_project2_ancova",
+  "source_file": "project 2/project 2.sas",
+  "source_blob_sha": "196db97fce2769ca4070f7924da60c2dbdf4379c",
+  "source_commit": "5992fe4280d40e630305f7d760da5f4a40795b34",
+  "notes": "Original script with data inlined as datalines (senic.csv rows / simulated rows for project 2), libname redirected to the working directory; analysis steps unchanged."
+}

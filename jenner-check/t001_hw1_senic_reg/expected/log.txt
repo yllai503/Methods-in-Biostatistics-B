@@ -1,0 +1,75 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          libname HW ".";
+NOTE: Library HW assigned path=..
+5
+6          data HW.SENIC;
+7            infile datalines dsd truncover;
+8            input id length age risk culture xray beds msch region census nurses svcs;
+9          datalines;
+110        ;
+111        run;
+NOTE: DATA HW.SENIC
+
+NOTE: Processing inline DATALINES (100 lines)
+
+NOTE: The data set HW.SENIC has 100 observations and 12 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+112
+113        proc reg data= hw.senic;
+114         model risk = beds;
+115        run;
+116
+117        proc reg data= hw.senic;
+NOTE: PROC REG data=HW.SENIC
+
+NOTE: PROC REG: processed 1 job(s) in batch
+118         model risk = svcs;
+119        run;
+120
+121        proc reg data= hw.senic;
+NOTE: PROC REG data=HW.SENIC
+
+NOTE: PROC REG: processed 1 job(s) in batch
+122         model nurses = age;
+123        run;
+124
+125        data hw.senic1;
+NOTE: PROC REG data=HW.SENIC
+
+NOTE: PROC REG: processed 1 job(s) in batch
+126         set hw.senic;
+127         med = msch;
+128         if med = 2 then med = 0;
+129        run;
+NOTE: DATA HW.SENIC1
+
+
+NOTE: There were 100 observations read from the data set HW.SENIC.
+NOTE: The data set HW.SENIC1 has 100 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+130
+131        proc reg data= hw.senic1;
+132         model nurses = med;
+133        run;
+NOTE: PROC REG data=HW.SENIC1
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: ./ods_output/reg_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics1.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals1.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot1.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics2.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals2.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot2.svg
+NOTE: ODS plot written: ./ods_output/reg_diagnostics3.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals3.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot3.svg
